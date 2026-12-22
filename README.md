@@ -1,25 +1,27 @@
-[![arckhe-segunda-opiniao — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-segunda-opiniao/)
-
 # arckhe-segunda-opiniao — ARCKHÉ AI
 
-Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
+[![arckhe-segunda-opiniao](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-segunda-opiniao/)
 
-**URL:** https://linnoff88-dev.github.io/arckhe-segunda-opiniao/
+**Conteúdo completo:** [https://linnoff88-dev.github.io/arckhe-segunda-opiniao/](https://linnoff88-dev.github.io/arckhe-segunda-opiniao/)
 
-## Estrutura
+## O que há neste repositório
 
-| Pasta | Conteúdo |
-|---|---|
-| `assets/` | Conteúdo publicado |
-| `en/` | Conteúdo publicado |
-| `es/` | Conteúdo publicado |
-| `i18n/` | Conteúdo publicado |
+- `assets`
+- `curso.html`
+- `en`
+- `es`
+- `i18n`
+- `index.html`
+- `landing.html`
 
-## Navegação
+## Na mesma família (N13)
 
-- [Página publicada](https://linnoff88-dev.github.io/arckhe-segunda-opiniao/)
-- [Repositório](https://github.com/linnoff88-dev/arckhe-segunda-opiniao)
+Outros projetos do núcleo **N13** — Educação ARCKHÉ (cursos temáticos avulsos):
+
+- [curso-monetizacao](https://linnoff88-dev.github.io/arckhe-curso-monetizacao/guia/)
+- [do-prompt-ao-papel](https://linnoff88-dev.github.io/arckhe-do-prompt-ao-papel/guia/)
+- [curso-cinema-ia](https://linnoff88-dev.github.io/arckhe-curso-cinema-ia/guia/)
 
 ---
 
-ARCKHÉ AI · [linnoff88-dev/arckhe-segunda-opiniao](https://github.com/linnoff88-dev/arckhe-segunda-opiniao)
+ARCKHÉ AI · [arckhe-segunda-opiniao](https://github.com/linnoff88-dev/arckhe-segunda-opiniao)
